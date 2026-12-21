@@ -24,6 +24,8 @@ description: |
 ---
 
 ## 檔案地圖（需要時才讀，不要一次全讀）
+> 從網址使用、沒有本機檔案時：路徑對應的完整網址在 https://github.com/xxblv81/family-trust-coach 首頁。批改改用 `references/papers/期-節.md`。
+
 | 要做的事 | 讀哪個檔 |
 |---|---|
 | 考試規則、題型、合格標準、報名 | `references/exam-facts.md` |

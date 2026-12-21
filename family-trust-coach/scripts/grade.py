@@ -175,6 +175,7 @@ def main():
     g.add_argument("--minutes", type=int); g.add_argument("--out")
     s = sub.add_parser("summary"); s.add_argument("folder")
     r = sub.add_parser("retest"); r.add_argument("concept"); r.add_argument("folder", nargs="?")
+    r.add_argument("--keep", default="7", help="留作總驗收的期別，不列出（預設第 7 期）")
     k = sub.add_parser("check"); k.add_argument("answers"); k.add_argument("folder", nargs="?")
     sub.add_parser("weight")
     w = sub.add_parser("show"); w.add_argument("id")
@@ -203,8 +204,8 @@ def main():
             done = {x["id"] for r_ in results(a.folder) for x in r_["rows"]}
         if a.folder:
             done |= {x["id"] for x in checked(a.folder)}
-        hit = [q["id"] for q in load() if q["concept"] == a.concept]
-        if not hit:
+        hit = [q["id"] for q in load() if q["concept"] == a.concept and not q["paper"].startswith(a.keep)]
+        if not any(q["concept"] == a.concept for q in load()):
             sys.exit("沒有這個觀念名稱，請用 weight 看清單。")
         print("還沒寫過：", "、".join(i for i in hit if i not in done) or "無")
         print("已寫過：", "、".join(i for i in hit if i in done) or "無")
