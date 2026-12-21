@@ -60,6 +60,7 @@ skills/family-trust-coach/
 
 ```
 /plugin marketplace update family-trust-coach
+/plugin update family-trust-coach@family-trust-coach
 ```
 
 或跟 Claude 說「幫我把 family-trust-coach 更新到最新版」。讀書進度不會受影響。
