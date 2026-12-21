@@ -1,5 +1,5 @@
 #!/bin/bash
-# 改完 family-trust-coach/ 裡的檔案後執行：重建批改表、commit、推上 GitHub
+# 改完 skills/family-trust-coach/ 裡的檔案後執行：重建批改表、commit、推上 GitHub
 # 用法：./update.sh "這次改了什麼"
 set -euo pipefail
 cd "$(dirname "$0")"

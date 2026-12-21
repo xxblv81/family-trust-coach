@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """從 official-map.json 產生每份試卷的批改表（給不能跑程式、只能讀網頁的 Claude 用）。"""
 import json, os
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "family-trust-coach", "references")
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "skills", "family-trust-coach", "references")
 qs = json.load(open(os.path.join(R, "official-map.json"), encoding="utf-8"))
 os.makedirs(os.path.join(R, "papers"), exist_ok=True)
 c = lambda s: s.replace("|", "／").replace("\n", " ")

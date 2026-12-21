@@ -1,0 +1,12 @@
+{
+  "name": "family-trust-coach",
+  "owner": { "name": "xxblv81" },
+  "metadata": { "description": "家族信託規劃顧問師考試陪跑教練" },
+  "plugins": [
+    {
+      "name": "family-trust-coach",
+      "source": "./",
+      "description": "家族信託規劃顧問師資格測驗陪跑教練：官方試卷檢測、診斷、針對弱點加強、複測"
+    }
+  ]
+}
